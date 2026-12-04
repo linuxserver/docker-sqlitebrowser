@@ -11,7 +11,6 @@ LABEL maintainer="aptalca"
 
 # title
 ENV TITLE=SQLiteBrowser \
-    NO_GAMEPAD=true \
     PIXELFLUX_WAYLAND=true
 
 RUN \
